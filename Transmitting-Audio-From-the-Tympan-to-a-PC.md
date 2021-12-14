@@ -1,6 +1,6 @@
 The Tympan has the capability to work as a USB audio interface. Using the Teensy library, input and output objects can be used in the audio processing pipeline which can enable a PC to stream audio in and out of the system, while also simultaneously performing the other audio processing functionalities.
 
-The Tympan library is yet to provide a wrapper class for this, so Teensy library objects have to be used, which can impose a few restrictions :
+The Tympan library is yet to provide a wrapper class for this, so Teensy library objects have to be used, which can impose a few restrictions:
 - The sampling rate of the audio to be transmitted should be 44117 Hz
 - The audio block size should be 128
 If these parameters aren't adhered to, it's likely that the output received in the PC will have distinctive clicks in it. These limitations (and odd behaviors) come with the Teensy audio library.
@@ -12,6 +12,3 @@ primarily need only the Audio option, however, having the Serial option as well 
 - On Audacity, select Teensy MIDI/Audio: USB Audio as the recording source (the microphone in the toolbar)
 - Also, change the sampling rate to 44100 Hz (bottom left corner of the window)
 - You can now start recording audio using the Tympan as a USB soundcard!
-The image below is the spectrogram plotted for the recorded audio on Audacity for real-time lowpass filtering with changeable
-cutoffs. As you can see, the cutoff frequency has been swept from ~1000 Hz to ~8000 Hz and back to ~1000 Hz.
-![image](uploads/0e148e88eaa6620b8ce6dbdfdf382ad2/image.png)
